@@ -1,0 +1,4 @@
+node_modules/
+recipes/
+/tmp/
+.claude/settings.local.json
